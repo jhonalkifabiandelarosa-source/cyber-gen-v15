@@ -1,0 +1,14 @@
+{
+  "name": "cyber-gen-v15",
+  "version": "15.2.0",
+  "description": "CYBER-GEN V15.2 - IA creada por el Ing. Jhonarky Fabian",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.4.10"
+  }
+}
